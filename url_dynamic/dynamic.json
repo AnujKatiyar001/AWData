@@ -5,6 +5,15 @@
         "p_sink_folder": "Calendar",
         "p_sink_file": "AdventureWorks_Calendar.csv"
     },
+
+    {
+
+   
+        "p_rel_url": "AnujKatiyar001/AWData/refs/heads/main/AdventureWorks_Customers.csv",
+        "p_sink_folder": "Customers",
+        "p_sink_file": "AdventureWorks_Customers.csv"
+    
+    },
     {
         "p_rel_url": "AnujKatiyar001/AWData/refs/heads/main/AdventureWorks_Product_Categories.csv",
         "p_sink_folder": "Product_Categories",
